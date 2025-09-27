@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 640">
+  <rect width="100%" height="100%" fill="#04050a"/>
+  <g transform="translate(48,48)">
+    <rect width="440" height="360" rx="18" fill="#0b1220" opacity="0.6"/>
+    <text x="480" y="64" fill="#cfeafe" font-size="36" font-family="sans-serif">Orbit SaaS</text>
+    <text x="480" y="104" fill="#8b9aae" font-size="14">Tokens, hero, pricing</text>
+  </g>
+</svg>
